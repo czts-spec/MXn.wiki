@@ -7,7 +7,7 @@
 | G-01 | V2NTx (ACS Nano 2025): V2GaN → V2NTx в расплаве фторидов 550 °C | STATE.json помечает как проверенное, но PDF/SI нет в refDoc | A | R-01 | Perplexity |
 | G-02 | Talapin Science 2023 Ti2NCl2 CVD + SI: T, давления, потоки TiCl4/N2, скорости роста, механизм «рост–изгиб–отрыв» | Центральный аналог нашего процесса; SI «not_verified» | A | R-02 | Perplexity + Gemini |
 | G-03 | Термохимия: ΔHf VCl2(s), VCl3(s), VCl4, VN, V2N, TiCl2; S°, Cp (JANAF/NIST, MP/OQMD) | В STATE ΔHf(VCl2)=−452 кДж/моль из памяти → «V unverified» | A | R-03 | Z + Perplexity |
-| G-04 | Существование V–N–Cl фаз (VNCl, V2NCl2), аналоги Ti2NCl2 | not_verified; определяет, куда целиться | A | R-04 | Perplexity + Z |
+| G-04 | Существование V–N–Cl фаз (VNCl, V2NCl2), аналоги Ti2NCl2 | not_verified; определяет, куда целиться | A | R-04 | Perplexity + Z Обновление 2026-12-17: V2C CVD найден (Ding 2026: V-фольга + VCl3 + CH4, 920 °C, гексагональный V2C без терминаций); V2N/V2NCl2 по N2 не найден; Jin 2022: V0.2Mo0.8N1.2 в расплаве Na2MoO4 под NH3, 650 °C. |
 | G-05 | CVD/ALD нитрида ванадия: прекурсоры (VCl4+NH3, TEMAV/TDMAV), окна T, самоограничение, PE-ALD | Нужна «кинетика самоограничения» и реальные окна | B | R-05 | Perplexity + Gemini |
 | G-06 | Газофазные поверхностные осцилляторы и автономные последовательности слоёв (CVD/ALD без внешней модуляции; Switzer Cu/Cu2O, Krastev, Ertl) | refDoc имеет только Sakai 2002 (жидкость) | A | R-06 | Gemini + Perplexity |
 | G-07 | Подложки: V–N на Al/Cu/Ru, риск AlN, диаграммы Al–V–N, «V2AlN» (спорно) | Tier-2 слэбы считаются; нет экспериментов | B | R-07 | Perplexity + Z |
